@@ -1330,7 +1330,9 @@
         "LEFT JOIN",
         "tables"
       ],
-      "uploaded": false
+      "uploaded": true,
+      "video_id": "j6-FTv79mCQ",
+      "upload_date": "2026-12-12T17:37:52.615898+00:00"
     },
     {
       "id": "cs084",
